@@ -1,0 +1,182 @@
+[
+  {
+    "site_code": "S01",
+    "category": { "en": "Monastery", "mn": "Хийд" },
+    "site_name": { "en": "Erdene Zuu Monastery", "mn": "Эрдэнэ Зуу хийд" },
+    "province": { "en": "Uvurkhangai", "mn": "Өвөрхангай" },
+    "year": 1586, "elevation_m": 1500, "unesco": true, "lat": 47.20, "lon": 102.84,
+    "description": {
+      "en": "One of the oldest surviving Buddhist monasteries in Mongolia, built beside ancient Karakorum.",
+      "mn": "Эртний Хархорумын дэргэд байгуулагдсан, Монголын хамгийн эртний буддын хийдүүдийн нэг."
+    },
+    "details": {
+      "en": "Erdene Zuu Monastery was founded in 1586 by Abtai Sain Khan on the southern edge of the former Mongol capital Karakorum, using stones taken from its ruins. Its high perimeter wall is lined with 108 stupas, and the compound preserves centuries-old temples, thangkas, and sculptures. It forms a key part of the UNESCO World Heritage Orkhon Valley Cultural Landscape.",
+      "mn": "Эрдэнэ Зуу хийдийг 1586 онд Абтай сайн хаан эртний нийслэл Хархорумын өмнөд хэсэгт, түүний балгасны чулууг ашиглан байгуулжээ. 108 суварга бүхий өндөр хэрмээр хүрээлэгдсэн энэ цогцолбор нь олон зуун жилийн түүхтэй сүм дуган, шүтээн, урлагийн дурсгалуудыг хадгалж ирсэн бөгөөд ЮНЕСКО-ийн Дэлхийн өвд бүртгэлтэй Орхоны хөндийн соёлын дурсгалт газрын гол бүрэлдэхүүн хэсэг юм."
+    }
+  },
+  {
+    "site_code": "S02",
+    "category": { "en": "Archaeological site", "mn": "Археологийн дурсгал" },
+    "site_name": { "en": "Karakorum", "mn": "Хархорум" },
+    "province": { "en": "Uvurkhangai", "mn": "Өвөрхангай" },
+    "year": 1220, "elevation_m": 1400, "unesco": true, "lat": 47.20, "lon": 102.82,
+    "description": {
+      "en": "Historic capital of the Mongol Empire in the fertile Orkhon Valley.",
+      "mn": "Орхоны хөндийд орших Монголын эзэнт гүрний түүхт нийслэл."
+    },
+    "details": {
+      "en": "Established in 1220 by Chinggis Khan and expanded as an imperial capital under Ogedei Khan, Karakorum stood at the crossroads of Eurasian trade and diplomacy in the Orkhon Valley. Although much of the city was later dismantled or abandoned, archaeological excavations have revealed workshops, palaces, and traces of diverse crafts and religions. It is inscribed as part of the Orkhon Valley Cultural Landscape.",
+      "mn": "1220 онд Чингис хааны зарлигаар суурь тавигдаж, Өгөөдэй хааны үед эзэнт гүрний нийслэл болон өргөжсөн Хархорум хот нь Орхоны хөндийд худалдаа, дипломатын чухал зангилаа болж байв. Өнөөдөр хотын ихэнх хэсэг балгас, туурь болон үлдсэн ч археологийн малтлагаар дархчуудын урлан, ордон, олон төрлийн соёл, шашны ул мөр илэрч, Орхоны хөндийн соёлын дурсгалт газрын хүрээнд хамгаалагддаг."
+    }
+  },
+  {
+    "site_code": "S03",
+    "category": { "en": "Monastery", "mn": "Хийд" },
+    "site_name": { "en": "Gandan Monastery", "mn": "Гандантэгчинлэн хийд" },
+    "province": { "en": "Ulaanbaatar", "mn": "Улаанбаатар" },
+    "year": 1809, "elevation_m": 1350, "unesco": false, "lat": 47.92, "lon": 106.89,
+    "description": {
+      "en": "Active center of Mongolian Buddhism in central Ulaanbaatar.",
+      "mn": "Улаанбаатар хотын төвд үйл ажиллагаа явуулж буй Монголын буддын шашны гол төв."
+    },
+    "details": {
+      "en": "Founded in 1809, Gandantegchinlen Monastery serves as the living heart of Buddhist learning and ritual in Ulaanbaatar. Its landmark temple houses the towering 26-meter bronze statue of Migjid Janraisig, while monks gather daily for chanting and philosophical study in surrounding prayer halls.",
+      "mn": "1809 онд байгуулагдсан Гандантэгчинлэн хийд нь өнөөдөр Улаанбаатар хот дахь буддын гүн ухаан, зан үйлийн идэвхтэй төв хэвээр байна. Энд 26 метр өндөр Мэгжид Жанрайсиг бурхны хүрэл шүтээн залагдсан гол дуган байхаас гадна лам хуврагууд өдөр бүр ном хурж, буддын гүн ухаанд суралцдаг."
+    }
+  },
+  {
+    "site_code": "S04",
+    "category": { "en": "Monument", "mn": "Хөшөө" },
+    "site_name": { "en": "Chinggis Khan Statue Complex", "mn": "Чингис хааны хөшөө цогцолбор" },
+    "province": { "en": "Tuv", "mn": "Төв" },
+    "year": 2008, "elevation_m": 1500, "unesco": false, "lat": 47.81, "lon": 107.52,
+    "description": {
+      "en": "Monumental stainless-steel equestrian statue of Chinggis Khan near the Tuul River.",
+      "mn": "Туул голын хөвөөнд сүндэрлэсэн Чингис хааны аварга морьт хөшөө цогцолбор."
+    },
+    "details": {
+      "en": "Completed in 2008 along the banks of the Tuul River in Tuv Province, this gleaming stainless-steel monument depicts Chinggis Khan on horseback at roughly 40 meters in height. A circular colonnade and museum sit beneath the base, while visitors can walk up through the horse's chest and neck to a viewing deck on its head overlooking the steppe.",
+      "mn": "Төв аймгийн нутагт Туул голын эрэгт 2008 онд ашиглалтад орсон энэхүү гялалзсан ган морьт хөшөө нь ойролцоогоор 40 метр өндөр сүндэрлэдэг. Суурийн хэсэгт музей болон баганат хүрээлэн байрлах ба зочид морины цээж, хүзүүгээр дамжин толгойн хэсгийн дээвэр дээр гарч уудам талыг тольдох боломжтой."
+    }
+  },
+  {
+    "site_code": "S05",
+    "category": { "en": "Nature", "mn": "Байгалийн дурсгал" },
+    "site_name": { "en": "Lake Khuvsgul", "mn": "Хөвсгөл нуур" },
+    "province": { "en": "Khuvsgul", "mn": "Хөвсгөл" },
+    "year": null, "elevation_m": 1645, "unesco": false, "lat": 51.00, "lon": 100.50,
+    "description": {
+      "en": "Deep alpine freshwater lake framed by taiga forests in northern Mongolia.",
+      "mn": "Хойд Монголын тайгын ой, уулсаар хүрээлэгдсэн гүн цэнгэг уст уулын нуур."
+    },
+    "details": {
+      "en": "Known as the 'Blue Pearl', Lake Khuvsgul is Mongolia's largest freshwater lake by volume and holds clear cold water fed by mountain streams. Dense larch taiga, rocky headlands, and rugged peaks surround its shoreline, making it a premier destination for hiking, boating, and winter ice exploration.",
+      "mn": "'Хөх сувд' хэмээн алдаршсан Хөвсгөл нуур нь усны эзлэхүүнээр Монголд хамгийн томд тооцогдох тунгалаг, хүйтэн устай цэнгэг нуур юм. Эрэг орчмоор нь шинэсэн тайга, хадат хошууд, сүрлэг уулс хүрээлэн орших тул явган аялал, усан онгоц, өвлийн мөсний аяллын гол бүс болдог."
+    }
+  },
+  {
+    "site_code": "S06",
+    "category": { "en": "Nature", "mn": "Байгалийн дурсгал" },
+    "site_name": { "en": "Flaming Cliffs (Bayanzag)", "mn": "Баянзаг" },
+    "province": { "en": "Umnugovi", "mn": "Өмнөговь" },
+    "year": null, "elevation_m": 1400, "unesco": false, "lat": 44.14, "lon": 103.73,
+    "description": {
+      "en": "Red sandstone badlands in the Gobi renowned for landmark dinosaur discoveries.",
+      "mn": "Үлэг гүрвэлийн түүхэн олдвороороо алдартай говийн улаан шавар, элсэн чулуун хясаа."
+    },
+    "details": {
+      "en": "Rising from the semi-arid Gobi landscape in Umnugovi Province, Bayanzag features dramatic red and orange sandstone cliffs that glow vividly at sunset. In the 1920s, Roy Chapman Andrews and his team made world-famous paleontological finds here, including the first scientifically recognized dinosaur nests and eggs alongside skeletons of Velociraptor and Protoceratops.",
+      "mn": "Өмнөговь аймгийн нутагт говийн уудам талд сүндэрлэх Баянзаг нь нар жаргах үед улаан, улбар шар өнгөөр туяарах элсэн чулуун хясаагаараа онцлогтой. 1920-иод онд энд хийгдсэн экспедицээр үлэг гүрвэлийн үүр, өндөгний анхны шинжлэх ухааны олдворууд болон велоцираптор, протоцератопсын олон тооны яс илэрч дэлхийн палеонтологийн түүхэнд мөнхөрчээ."
+    }
+  },
+  {
+    "site_code": "S07",
+    "category": { "en": "Sacred site", "mn": "Ариун газар" },
+    "site_name": { "en": "Burkhan Khaldun", "mn": "Бурхан халдун" },
+    "province": { "en": "Khentii", "mn": "Хэнтий" },
+    "year": null, "elevation_m": 2362, "unesco": true, "lat": 48.80, "lon": 108.70,
+    "description": {
+      "en": "Revered mountain in the Khentii range deeply tied to Mongol statehood and Chinggis Khan.",
+      "mn": "Монголын түүх, Чингис хаантай салшгүй холбоотой Хэнтийн нурууны шүтээн уул."
+    },
+    "details": {
+      "en": "Towering in the Khentii Mountains at 2,362 meters, Burkhan Khaldun has long been venerated as a sacred peak in Mongol history and tradition. Oral epics and chronicles link the mountain to Chinggis Khan's early refuge, spiritual devotion, and final resting place, and it is protected as a UNESCO World Heritage sacred landscape.",
+      "mn": "Хэнтийн нуруунд далайн түвшнээс 2,362 метр өндөрт өргөгдсөн Бурхан Халдун уул нь Монголын түүх, уламжлалд эртнээс ариун шүтээн хэмээн дээдлэгдэж иржээ. Түүхэн сурвалж, домогт Чингис хааны амьдрал, шүтлэг, онгоны түүхтэй холбогддог тус уул нь ЮНЕСКО-ийн Дэлхийн өвд ариун дагшин соёлын ландшафт хэлбэрээр бүртгэлтэй."
+    }
+  },
+  {
+    "site_code": "S08",
+    "category": { "en": "Archaeological site", "mn": "Археологийн дурсгал" },
+    "site_name": { "en": "Tsagaan Salaa Petroglyphs", "mn": "Цагаан салаа хадны зураг" },
+    "province": { "en": "Bayan-Ulgii", "mn": "Баян-Өлгий" },
+    "year": null, "elevation_m": 2000, "unesco": true, "lat": 49.30, "lon": 87.80,
+    "description": {
+      "en": "Extensive prehistoric rock engravings in the high Altai valleys.",
+      "mn": "Өндөр Алтайн хөндийд хадгалагдсан эртний үеийн өргөн хүрээт хадны сүг зураг."
+    },
+    "details": {
+      "en": "Spread across glacial valleys and rock slabs in Bayan-Ulgii Province, the Tsagaan Salaa and Baga Oigor petroglyphs record thousands of years of life in the Mongolian Altai. Carvings depict ibex, deer, wolves, wagons, riders, and hunting scenes, offering a visual chronicle from prehistoric hunting-gathering through pastoral nomadism. They belong to the UNESCO Petroglyphic Complexes of the Mongolian Altai.",
+      "mn": "Баян-Өлгий аймгийн өндөр уулын хөндий, хад чулууны гадаргуу дээр тархсан Цагаан салаа, Бага Ойгорын сүг зургууд нь Монгол Алтайн олон мянган жилийн түүхийг өгүүлдэг. Янгир ямаа, буга, чоно, тэрэг, морьтон баатар, ан агнуурын дүрслэлүүд нь анчин-цуглуулагчдын үеэс нүүдлийн мал аж ахуй хүртэлх амьдралыг харуулдаг бөгөөд ЮНЕСКО-ийн Монгол Алтайн хадны зургийн цогцолборт багтдаг."
+    }
+  },
+  {
+    "site_code": "S09",
+    "category": { "en": "Nature", "mn": "Байгалийн дурсгал" },
+    "site_name": { "en": "Uvs Lake Basin", "mn": "Увс нуурын хотгор" },
+    "province": { "en": "Uvs", "mn": "Увс" },
+    "year": null, "elevation_m": 759, "unesco": true, "lat": 50.30, "lon": 92.80,
+    "description": {
+      "en": "Endorheic saline lake basin in western Mongolia with striking ecological contrasts.",
+      "mn": "Эрс тэс уур амьсгал, байгалийн олон янз бүслүүртэй Баруун Монголын давст нуурын хотгор."
+    },
+    "details": {
+      "en": "Covering the lowest part of a vast closed basin in Uvs Province, saline Uvs Lake is the largest lake in Mongolia by surface area. The surrounding basin compresses diverse habitats—from arid steppes and sand dunes to wetlands and alpine tundra—into a compact region, supporting rich migratory birdlife and forming a UNESCO World Heritage site.",
+      "mn": "Увс аймгийн өргөн уудам битүү хотгорын хамгийн нам дор хэсэгт орших давст Увс нуур нь гадаргын талбайгаараа Монголын хамгийн том нуур юм. Энэ хотгор нь хуурай хээр, элсэн манхан, намгархаг эрэг, уулын тундр зэрэг олон экосистемийг ойр зайд багтааж, нүүдлийн шувуудын чухал нутаг болдог бөгөөд ЮНЕСКО-ийн Дэлхийн өвд бүртгэлтэй."
+    }
+  },
+  {
+    "site_code": "S10",
+    "category": { "en": "Nature", "mn": "Байгалийн дурсгал" },
+    "site_name": { "en": "Terkhiin Tsagaan Lake", "mn": "Тэрхийн цагаан нуур" },
+    "province": { "en": "Arkhangai", "mn": "Архангай" },
+    "year": null, "elevation_m": 2060, "unesco": false, "lat": 48.17, "lon": 99.72,
+    "description": {
+      "en": "Highland volcanic-dammed lake beside Khorgo crater in Arkhangai.",
+      "mn": "Архангай аймагт Хоргын тогооны дэргэд орших галт уулын гаралтай өндөрлөгийн нуур."
+    },
+    "details": {
+      "en": "Set at 2,060 meters in Arkhangai Province, Terkhiin Tsagaan Lake formed when basaltic lava flows dammed river valleys during past volcanic eruptions. Paired with the nearby Khorgo cinder cone and basaltic gorges, the clear waters and grassy shores attract hikers, campers, and nature photographers.",
+      "mn": "Архангай аймгийн нутагт далайн түвшнээс 2,060 метр өндөрт орших Тэрхийн цагаан нуур нь эртний галт уулын дэлбэрэлтийн хайлмаг лаав голын хөндийг хааснаар үүсжээ. Ойролцоох Хоргын тогоо, хүрмэн чулуун хавцлын хамт тунгалаг ус, ногоон эрэг нь явган аялагчид, амрагчдын дуртай газар юм."
+    }
+  },
+  {
+    "site_code": "S11",
+    "category": { "en": "Monastery", "mn": "Хийд" },
+    "site_name": { "en": "Amarbayasgalant Monastery", "mn": "Амарбаясгалант хийд" },
+    "province": { "en": "Selenge", "mn": "Сэлэнгэ" },
+    "year": 1727, "elevation_m": 900, "unesco": false, "lat": 49.47, "lon": 105.08,
+    "description": {
+      "en": "Symmetric 18th-century monastic complex in a quiet valley of Selenge Province.",
+      "mn": "Сэлэнгэ аймгийн үзэсгэлэнт хөндийд орших XVIII зууны тэгш хэмт архитектурын хийд."
+    },
+    "details": {
+      "en": "Constructed between 1727 and 1736 in honor of the sculptor and religious leader Zanabazar, Amarbayasgalant Monastery sits in the tranquil Iven Valley beneath Mount Buren-Khaan in Selenge Province. Its balanced axial layout, timber halls, and surviving historic statues make it one of Mongolia's finest preserved monastic ensembles.",
+      "mn": "Өндөр гэгээн Занабазарт зориулан 1727–1736 онд барьсан Амарбаясгалант хийд нь Сэлэнгэ аймгийн Бүрэн хаан уулын өвөрт, Ивэнгийн хөндийд оршдог. Тэгш хэмт төлөвлөлт, модон хийцийн сүм дуганууд, хадгалагдан үлдсэн түүхэн шүтээнүүдээрээ Монголд хамгийн сайн хадгалагдсан томоохон хийдийн цогцолборуудын нэг юм."
+    }
+  },
+  {
+    "site_code": "S12",
+    "category": { "en": "Nature", "mn": "Байгалийн дурсгал" },
+    "site_name": { "en": "Urantogoo Volcano", "mn": "Урантогоо галт уул" },
+    "province": { "en": "Bulgan", "mn": "Булган" },
+    "year": null, "elevation_m": 1000, "unesco": false, "lat": 48.20, "lon": 103.60,
+    "description": {
+      "en": "Distinctive extinct cone volcano with a crater lake in Bulgan Province.",
+      "mn": "Булган аймгийн нутагт орших тогоондоо нууртай, унтарсан конус хэлбэрийн галт уул."
+    },
+    "details": {
+      "en": "Located in Bulgan Province, Urantogoo is a well-defined extinct volcano with steep forested slopes and a bowl-shaped crater holding a small pond. Protected as a natural monument, its rim trail offers sweeping views of surrounding forests and valleys and is popular for day hikes.",
+      "mn": "Булган аймгийн нутагт орших Урантогоо нь ой модоор бүрхэгдсэн эгц хажуу, дунд нь жижиг тогтоол устай гүн тогоо бүхий унтарсан галт уул юм. Байгалийн дурсгалт газраар хамгаалагдсан энэ уулын тогооны ирмэгээр алхаж ойр орчмын ой, хөндийг харах боломжтой тул явган аялалд тохиромжтой."
+    }
+  }
+]

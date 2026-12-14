@@ -1,0 +1,4 @@
+{
+  "en": { "overviewText": "This web application is a Single Page Application (SPA) about the historical and natural heritage sites of Mongolia.\n\nOn the map, click a province to see its heritage sites. You can search sites by name, category and province, compare two sites, and browse the gallery.\n\nThe interface supports Mongolian and English, and a dark mode." },
+  "mn": { "overviewText": "Энэхүү вэб нь Монгол Улсын түүх, байгалийн дурсгалт газрын тухай нэг хуудсан програм (SPA) юм.\n\nГазрын зураг дээрх аймгийг дарж тухайн аймгийн дурсгалт газрыг харна. Дурсгалт газрыг нэр, төрөл, аймгаар хайх, хоёр газрыг харьцуулах, зургийн цомог үзэх боломжтой.\n\nХоёр хэл (монгол, англи)." }
+}

@@ -1,0 +1,87 @@
+[data-theme="dark"] {
+  --border: #2d3036;
+  --sidebar-bg: #1d2024;
+  --page-bg: #15171a;
+  --text-main: #ece8df;
+  --text-soft: #9aa3b2;
+  --active-bg: #2a2d33;
+  --hover-bg: #24272c;
+  --overlay: rgba(0, 0, 0, 0.7);
+  --shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+
+  body,
+  .app-sticky,
+  .navbar,
+  .navbar-menu,
+  .navbar-item {
+    background-color: var(--page-bg);
+    color: var(--text-main);
+  }
+
+  .navbar-item:hover,
+  .navbar-item.is-active {
+    background-color: var(--hover-bg);
+  }
+
+  .app-txt,
+  .title,
+  .subtitle,
+  .app-subtitle,
+  .content,
+  .menu-label {
+    color: var(--text-main);
+  }
+
+  .box,
+  .card,
+  .modal-card,
+  .modal-card-body,
+  .modal-card-head,
+  .modal-card-foot,
+  .modal-content,
+  .app-sidebar {
+    background-color: var(--sidebar-bg);
+    color: var(--text-main);
+  }
+
+  .modal-card-title {
+    color: var(--text-main);
+  }
+
+  .table {
+    background-color: var(--sidebar-bg);
+    color: var(--text-main);
+
+    th,
+    td {
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    &.is-striped tbody tr:not(.is-selected):nth-child(even) {
+      background-color: var(--hover-bg);
+    }
+  }
+
+  .input,
+  .select select {
+    background-color: var(--hover-bg);
+    color: var(--text-main);
+    border-color: var(--border);
+  }
+
+  .app-sublist-item:hover {
+    background: var(--hover-bg);
+  }
+
+  .button.is-primary {
+    background-color: var(--green);
+    border-color: var(--green);
+    color: #fff;
+  }
+
+  .tag.is-primary {
+    background-color: var(--green);
+    color: #fff;
+  }
+}
