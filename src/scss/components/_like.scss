@@ -1,0 +1,47 @@
+.like-button {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 1rem;
+  border-radius: 14px;
+  background: #1f2227;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+
+  input {
+    display: none;
+  }
+
+  .like {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+    user-select: none;
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .like-icon {
+    width: 24px;
+    height: 24px;
+    fill: #8a8f98;
+    transition: fill 0.25s ease, transform 0.25s ease;
+  }
+
+  input:checked + .like .like-icon {
+    fill: #ef4b4b;
+    animation: heartPop 0.4s ease;
+  }
+
+  .like-count {
+    padding: 10px 16px;
+    font-weight: 700;
+  }
+}
+
+@keyframes heartPop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}

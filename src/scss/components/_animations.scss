@@ -1,0 +1,71 @@
+// Хуудас орж ирэх animation
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pinBounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-6px); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+#app > *,
+.app-main-content > * {
+  animation: fadeUp 0.5s ease both;
+}
+
+// Газрын зураг: аймаг дээр hover хийхэд өнгө, томрол
+#svg-container svg path {
+  transition: fill 0.25s ease, transform 0.25s ease, filter 0.25s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+
+  &:hover {
+    fill: var(--orange);
+    transform: scale(1.03);
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.3));
+  }
+}
+
+
+
+// Hero гарчиг, текст
+.hero-banner {
+  background-size: 200% 200%;
+  animation: fadeUp 0.6s ease both, shimmer 8s linear infinite;
+}
+
+// Карт, товч дээр hover
+.card { animation: fadeUp 0.5s ease both; }
+.button:active { transform: scale(0.96); }
+
+// Хүснэгтийн мөр дараалан гарна
+.table tbody tr {
+  animation: fadeUp 0.4s ease both;
+  @for $i from 1 through 12 {
+    &:nth-child(#{$i}) { animation-delay: #{$i * 0.04}s; }
+  }
+}
+
+// Modal гарахад
+.modal.is-active .modal-card {
+  animation: fadeUp 0.3s ease both;
+}
+
+// Dark mode солигдоход зөөлөн шилжилт
+body, .navbar, .box, .card, .app-sidebar, .table {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+// Хэрэглэгч animation хүсэхгүй бол унтраана (accessibility)
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,44 @@
+.form-control {
+  position: relative;
+  margin: 1.2rem 0 1.5rem;
+  width: 100%;
+
+  input {
+    background-color: transparent;
+    border: 0;
+    border-bottom: 2px solid var(--text-soft);
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 1rem;
+    color: var(--text-main);
+
+    &:focus,
+    &:valid {
+      outline: 0;
+      border-bottom-color: var(--green);
+    }
+  }
+
+  label {
+    position: absolute;
+    top: 12px;
+    left: 0;
+    pointer-events: none;
+    color: var(--text-soft);
+
+    span {
+      display: inline-block;
+      font-size: 1rem;
+      min-width: 5px;
+      transition: 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+  }
+
+  input:focus + label span,
+  input:valid + label span {
+    color: var(--green);
+    transform: translateY(-26px);
+    font-size: 0.85rem;
+  }
+}
